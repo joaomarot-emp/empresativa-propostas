@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta · Físio Oliveira · EmpresAtiva</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0B0B; --panel:#121713; --green:#15251B; --line:#232421; --line2:#222A23;
+  --accent:#B26936; --accent-hi:#D4915A; --text:#F3F3F3; --body:#D6D1C6; --muted:#A6A6A6; --dim:#6E726B;
+  --sans:'Poppins',Arial,Helvetica,sans-serif; --mono:'Space Mono','Courier New',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--body);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1080px,88vw);margin:0 auto}
+section{padding:96px 0;border-top:1px solid transparent}
+h1,h2,h3{color:var(--text);font-family:var(--sans)}
+h1{font-weight:800;text-transform:uppercase;font-size:clamp(36px,5.6vw,68px);line-height:1.05;letter-spacing:-.01em;max-width:17ch}
+h1 em,h2 em{font-style:normal;color:var(--accent)}
+h2{font-weight:800;text-transform:uppercase;font-size:clamp(28px,4vw,46px);line-height:1.08;letter-spacing:-.005em;max-width:20ch;margin-bottom:18px}
+h3{font-weight:700;font-size:18px;line-height:1.3}
+.label{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.label::before{content:"";width:26px;height:1px;background:var(--accent)}
+.sub{color:var(--body);max-width:58ch;font-size:17px;margin-bottom:44px}
+.alt{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-weight:800;font-size:14px;letter-spacing:.02em;text-transform:uppercase;color:var(--text)}
+.logo b{color:var(--accent)}
+.btn{display:inline-block;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:13px 22px;border:1px solid var(--accent);background:var(--accent);color:#0B0B0B;border-radius:2px;transition:filter .15s}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:transparent;border-color:#3A3B38;color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent)}
+.hero{padding:104px 0 88px;background:
+  linear-gradient(rgba(21,37,27,.35) 1px,transparent 1px) 0 0/64px 64px,
+  linear-gradient(90deg,rgba(21,37,27,.35) 1px,transparent 1px) 0 0/64px 64px,
+  radial-gradient(ellipse at 70% 0%,rgba(21,37,27,.9),transparent 60%),var(--bg)}
+.hero p.lede{font-size:18px;max-width:52ch;margin:26px 0 32px;color:var(--body)}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.note{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.stats{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:28px 24px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{display:block;font-size:clamp(26px,3vw,34px);font-weight:800;color:var(--accent);line-height:1.1}
+.stat span{font-size:13px;color:var(--muted);display:block;margin-top:6px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:26px}
+.card .n{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:14px}
+.card p{font-size:14.5px;color:var(--muted);margin-top:8px}
+.quote{border-left:3px solid var(--accent);padding:6px 0 6px 24px;margin-top:44px;font-size:clamp(19px,2.2vw,24px);font-weight:600;color:var(--text);line-height:1.45;max-width:48ch}
+.quote span{color:var(--accent-hi)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line2);border-radius:3px;padding:30px}
+.alt .panel{background:var(--bg)}
+.panel.hi{border-color:#4A3322}
+.panel h4{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin-bottom:18px}
+.panel.hi h4{color:var(--accent-hi)}
+.panel p{font-size:14.5px;color:var(--muted)}
+.panel p+p{margin-top:12px}
+.big{font-size:clamp(34px,4.4vw,52px);font-weight:800;color:var(--accent);line-height:1.1;margin-bottom:12px}
+.funnel .row{display:grid;grid-template-columns:170px 1fr 48px;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--line);font-size:14px}
+.funnel .row:first-of-type{border-top:none}
+.bar{height:10px;background:#1A201B;border-radius:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:#5E625B;border-radius:5px}
+.bar i.g{background:var(--accent)}
+.funnel b{text-align:right;color:var(--text);font-variant-numeric:tabular-nums}
+.grp{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:34px 0 4px}
+.tl{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--line)}
+.tl .tag{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}
+.tl .tag b{display:block;font-family:var(--sans);font-size:22px;letter-spacing:0;color:var(--text);font-weight:800;margin-top:4px}
+.tl p{font-size:14.5px;color:var(--muted);margin-top:6px;max-width:64ch}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.item{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:20px}
+.alt .item{background:var(--bg)}
+.item .n{font-family:var(--mono);color:var(--accent);font-size:13px;padding-top:2px}
+.item p{font-size:14px;color:var(--muted);margin-top:4px}
+.plan .price{font-size:44px;font-weight:800;color:var(--text);line-height:1;margin:6px 0 6px}
+.plan .price small{font-size:14px;font-weight:400;color:var(--muted)}
+.plan .sub2{font-size:13px;color:var(--muted);margin-bottom:18px}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.plan li{position:relative;padding-left:20px;font-size:14.5px;color:var(--body)}
+.plan li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+.badge{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#0B0B0B;background:var(--accent);padding:4px 10px;border-radius:2px;margin-bottom:14px}
+.badge.off{background:#26302A;color:var(--muted)}
+.xlist{list-style:none;display:flex;flex-direction:column}
+.xlist li{padding:12px 0 12px 24px;border-top:1px solid var(--line);font-size:14.5px;position:relative;color:var(--body)}
+.xlist li:first-child{border-top:none}
+.xlist li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+td,th{padding:14px 0;border-top:1px solid var(--line);vertical-align:top;text-align:left}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:400;border-top:none;padding-top:0}
+td+td,th+th{text-align:right;font-variant-numeric:tabular-nums;color:var(--text);padding-left:14px;white-space:nowrap}
+td small{display:block;color:var(--dim);font-size:12.5px;white-space:normal}
+tr.t td{font-weight:700;color:var(--accent-hi)}
+.author{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center}
+.metrics{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap}
+.metric{background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:14px 20px}
+.metric b{display:block;font-size:26px;font-weight:800;color:var(--accent)}
+.metric span{font-size:12px;color:var(--muted)}
+.bq{background:var(--green);border-left:3px solid var(--accent);padding:26px 28px;font-size:17px;font-weight:600;color:var(--text);line-height:1.5}
+.bq small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-hi);margin-top:14px;font-weight:400}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-weight:600;color:var(--text);font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-family:var(--mono);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--muted);font-size:14.5px;max-width:66ch}
+.final{text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(21,37,27,.95),var(--bg) 70%);padding:104px 0 96px}
+.final .label{justify-content:center}
+.final .label::before{display:none}
+.final h2{margin-left:auto;margin-right:auto;max-width:16ch}
+.final .sub{margin-left:auto;margin-right:auto}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left;margin:0 0 40px}
+.steps .card h3{font-size:16px}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+@media (max-width:860px){
+  section{padding:68px 0}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:none;padding-left:0}
+  .stat{border-top:1px solid var(--line)} .stat:nth-child(-n+2){border-top:none}
+  .cards,.two,.items,.author,.steps{grid-template-columns:1fr}
+  .tl{grid-template-columns:1fr;gap:8px}
+  .funnel .row{grid-template-columns:1fr 48px} .funnel .row span{grid-column:1/-1}
+}
+@media print{.top{position:static}.btn{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">EmpresAtiva <b>Digital</b></div>
+    <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <p class="label">Proposta comercial · Físio Oliveira</p>
+    <h1>Mais pacientes de coluna no Recreio <em>—</em> com previsibilidade</h1>
+    <p class="lede">Para Thiago e Andreia. Tudo o que conversamos na reunião de 02/12/2026: como o tráfego pago traria pacientes da região para a Físio Oliveira, o que ajustar na vitrine do Instagram e as duas opções de trabalho.</p>
+    <div class="cta">
+      <a class="btn" href="#opcoes">Ver as opções</a>
+      <a class="btn ghost" href="#projecao">Ver a projeção</a>
+    </div>
+    <p class="note">Reunião de 02/12/2026 · Retorno combinado: sexta-feira, 04/12/2026</p>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>R$ 250</b><span>Consulta de quiropraxia, base da projeção</span></div>
+    <div class="stat"><b>8 a cada 100</b><span>Leads que compram, no padrão de mercado</span></div>
+    <div class="stat"><b>R$ 1.000</b><span>Em anúncio gerariam R$ 2.000 em vendas (cenário)</span></div>
+    <div class="stat"><b>5 min</b><span>Meta para responder o primeiro contato</span></div>
+  </div>
+</div>
+
+<section id="diagnostico">
+  <div class="wrap">
+    <p class="label">O que vimos na reunião</p>
+    <h2>A clínica tem o serviço. Falta a vitrine</h2>
+    <p class="sub">Olhamos juntos o Google, a biblioteca de anúncios do Facebook e o Instagram da Físio Oliveira Recreio. Três pontos apareceram.</p>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h3>Não aparece em "quiropraxia recreio"</h3><p>Na busca do Google, apareceram concorrentes pagos e orgânicos. A Físio Oliveira ficou de fora porque o perfil está como fisioterapia e pilates, sem a quiropraxia nos serviços cadastrados.</p></div>
+      <div class="card"><div class="n">02</div><h3>O Instagram não diz do que a clínica é referência</h3><p>Vídeos sem gancho nos três primeiros segundos, sem legenda, com imagem de baixa qualidade e sem explicação do que está sendo tratado.</p></div>
+      <div class="card"><div class="n">03</div><h3>Falta prova social</h3><p>Não há depoimentos de pacientes no perfil. É o que mais convence quem está com dor e ainda não conhece a clínica.</p></div>
+    </div>
+    <div class="quote">A dor mais comum é a coluna. A clínica precisa ser <span>a referência em coluna vertebral no Recreio</span>.</div>
+    <p class="note" style="margin-top:28px">Fonte: reunião de 02/12/2026 com Thiago.</p>
+  </div>
+</section>
+
+<section id="trafego" class="alt">
+  <div class="wrap">
+    <p class="label">Como funciona o tráfego pago</p>
+    <h2>Anúncio para quem está perto e tem dor</h2>
+    <p class="sub">Muita gente no Recreio tem dor na coluna e nem sabe que a Físio Oliveira existe. O anúncio coloca a clínica na frente dessas pessoas.</p>
+    <div class="items">
+      <div class="item"><div class="n">01</div><div><h3>Anúncios em vídeo e imagem</h3><p>Feitos pela nossa equipe de design e direcionados ao raio do Recreio, no Instagram, no Facebook e no Google.</p></div></div>
+      <div class="item"><div class="n">02</div><div><h3>Contato direto no WhatsApp</h3><p>Quem se interessa chama a clínica. A cada novo contato, um alerta chega no grupo ou no número de vocês.</p></div></div>
+      <div class="item"><div class="n">03</div><div><h3>Resposta em até 5 minutos</h3><p>Quem responde primeiro leva o paciente. Se o contato fica sem resposta, o algoritmo passa a mostrar os concorrentes para ele.</p></div></div>
+      <div class="item"><div class="n">04</div><div><h3>Classificação por inteligência artificial</h3><p>Uma ferramenta ligada ao WhatsApp separa os contatos em desqualificados, qualificados e agendados, e devolve isso ao anúncio para ele buscar mais pessoas parecidas com quem agenda.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projecao">
+  <div class="wrap">
+    <p class="label">A projeção de vendas</p>
+    <h2>A conta que fizemos juntos na reunião</h2>
+    <p class="sub">Usamos o padrão de mercado para a área de saúde e estética e o valor da consulta de quiropraxia informado por vocês, R$ 250.</p>
+    <div class="two">
+      <div class="panel hi">
+        <h4>Funil de referência</h4>
+        <div class="big">100 → 22 → 8</div>
+        <p>De cada 100 leads, 22 são qualificados: moram na região de atendimento, têm uma dor que a clínica trata e podem pagar. Desses 22, 36% compram. No total, 8 vendas a cada 100 leads.</p>
+      </div>
+      <div class="panel funnel">
+        <h4>Cenários com R$ 1.000 de anúncio</h4>
+        <table>
+          <tr><th>Cenário</th><th>Vendas</th><th>Receita</th></tr>
+          <tr><td>100 leads</td><td>8</td><td>R$ 2.000</td></tr>
+          <tr><td>200 leads<small>Se o lead sair mais barato</small></td><td>16</td><td>R$ 4.000</td></tr>
+        </table>
+        <p class="note" style="margin-top:14px;line-height:1.7">Receita da primeira consulta, a R$ 250.</p>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:20px">
+      <h4>Como ler esta conta</h4>
+      <p>Isso é um cenário baseado no padrão de mercado, e não uma promessa de resultado. Ela considera só a verba de anúncio e a primeira consulta. Não inclui a mensalidade da agência nem os pacotes de 5 ou 10 sessões que a Andreia pode fechar depois da primeira consulta.</p>
+      <p>Na reunião, com margem de 50% como exemplo, R$ 2.000 de venda para R$ 1.000 de anúncio ficaria no ponto de equilíbrio. A família ainda não calculou a margem real da operação, e esse número muda a conta.</p>
+    </div>
+  </div>
+</section>
+
+<section id="quiropraxia" class="alt">
+  <div class="wrap">
+    <p class="label">Onde está o maior potencial</p>
+    <h2>Quiropraxia como carro-chefe</h2>
+    <p class="sub">Entre os serviços citados na reunião, a quiropraxia é o de maior valor.</p>
+    <div class="two">
+      <div class="panel hi">
+        <h4>O que pesa a favor</h4>
+        <ul class="xlist">
+          <li>A consulta de quiropraxia é de R$ 250 e a de fisioterapia, de R$ 200</li>
+          <li>Pacotes de 5 e 10 sessões podem vir depois da primeira consulta</li>
+          <li>O pilates de duas vezes por semana é R$ 349 por mês, e continua como serviço importante da clínica</li>
+          <li>Só a Andreia faz a quiropraxia, e atende de quatro a cinco pacientes por dia, segundo o Thiago</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>O que precisa mudar</h4>
+        <ul class="xlist">
+          <li>Incluir a quiropraxia nos serviços do perfil do Google, para aparecer nas buscas</li>
+          <li>Posicionar o Instagram em torno da coluna, com gancho, legenda e depoimentos</li>
+          <li>Manter os outros serviços nos destaques, como prevenção de lesões e pilates</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="entrega">
+  <div class="wrap">
+    <p class="label">A entrega</p>
+    <h2>O que a Físio Oliveira recebe</h2>
+    <p class="sub">Equipe fixa da agência, sem freelancers, com acompanhamento toda semana pelo grupo de WhatsApp.</p>
+    <div class="items">
+      <div class="item"><div class="n">01</div><div><h3>Tráfego pago</h3><p>Em uma plataforma, Meta ou Google, a escolher com vocês.</p></div></div>
+      <div class="item"><div class="n">02</div><div><h3>Site ou landing page</h3><p>Criada por nós, para a pessoa entender tudo o que a clínica trata antes de chamar no WhatsApp.</p></div></div>
+      <div class="item"><div class="n">03</div><div><h3>Equipe de design</h3><p>Imagens, carrosséis e vídeos editados para os anúncios.</p></div></div>
+      <div class="item"><div class="n">04</div><div><h3>WhatsApp integrado</h3><p>Alerta de novo contato e classificação inteligente dos leads.</p></div></div>
+      <div class="item"><div class="n">05</div><div><h3>Painel em tempo real</h3><p>Valor investido, leads, custo por lead, cliques e os anúncios que estão melhor.</p></div></div>
+      <div class="item"><div class="n">06</div><div><h3>Relatório e reunião mensal</h3><p>Relatório toda segunda-feira no grupo de WhatsApp, briefing semanal e uma reunião mensal de fechamento com o resultado.</p></div></div>
+    </div>
+    <div class="panel" style="margin-top:20px">
+      <h4>Também disponíveis, fora do valor desta proposta</h4>
+      <p>CRM e atendente de inteligência artificial, que faz a primeira abordagem 24 horas por dia ou só fora do horário comercial. Thiago comentou que contatos de fim de semana ficam sem resposta, e é aí que o atendente ajuda. Não entrou nos valores apresentados na reunião. Se fizer sentido, combinamos à parte.</p>
+    </div>
+  </div>
+</section>
+
+<section id="opcoes" class="alt">
+  <div class="wrap">
+    <p class="label">As opções</p>
+    <h2>Duas formas de começar</h2>
+    <p class="sub">As duas incluem o tráfego pago. A segunda soma o social media com filmmaker profissional.</p>
+    <div class="two">
+      <div class="panel plan">
+        <span class="badge off">Opção 1 · Tráfego</span>
+        <div class="price">R$ 1.297 <small>/ mês</small></div>
+        <div class="sub2">Mais a verba de anúncio, à parte</div>
+        <ul>
+          <li>Tráfego pago em uma plataforma, Meta ou Google</li>
+          <li>Site ou landing page</li>
+          <li>Equipe de design para os anúncios</li>
+          <li>WhatsApp integrado com classificação inteligente</li>
+          <li>Painel em tempo real e reunião mensal de resultados</li>
+        </ul>
+      </div>
+      <div class="panel plan hi">
+        <span class="badge">Opção 2 · Tráfego + Social media</span>
+        <div class="price">R$ 1.997 <small>/ mês</small></div>
+        <div class="sub2">R$ 997 de tráfego + R$ 1.000 de social media, valor promocional · Mais a verba de anúncio, à parte</div>
+        <ul>
+          <li>Tudo da Opção 1</li>
+          <li>Filmmaker profissional na clínica, com câmera e gimbal</li>
+          <li>De 12 a 14 vídeos gravados por visita, para abastecer dois meses, e nova gravação a cada dois meses</li>
+          <li>Ritmo de quatro conteúdos por semana: um vídeo e três estáticos, entre imagens e carrosséis</li>
+          <li>Depoimentos de pacientes gravados no dia do atendimento</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:20px">
+      <h4>Investimento total da Opção 2</h4>
+      <table>
+        <tr><td>Tráfego pago e estruturação<small>Valor reduzido quando contratado junto com o social media</small></td><td>R$ 997,00</td></tr>
+        <tr><td>Social media com filmmaker profissional</td><td>R$ 1.000,00</td></tr>
+        <tr><td>Mensalidade da agência</td><td>R$ 1.997,00</td></tr>
+        <tr><td>Verba de anúncio, paga por vocês, à parte<small>Valor sugerido na reunião: cerca de R$ 600 por mês</small></td><td>≈ R$ 600,00</td></tr>
+        <tr class="t"><td>Total mensal estimado, como conversado</td><td>≈ R$ 2.600</td></tr>
+      </table>
+    </div>
+    <p class="note" style="margin-top:20px;line-height:1.7">Valores apresentados na reunião de 02/12/2026 e válidos até o retorno combinado, na sexta-feira, 04/12/2026.</p>
+  </div>
+</section>
+
+<section id="indicacao">
+  <div class="wrap">
+    <p class="label">Nossa indicação</p>
+    <h2>Se for começar por uma coisa só, comece pelo tráfego</h2>
+    <p class="sub">O tráfego é o que traz pacientes de imediato. O social media constrói a base a médio e longo prazo. Os dois se completam: quem chega pelo anúncio vai olhar o perfil antes de chamar.</p>
+    <div class="two">
+      <div class="panel hi">
+        <h4>Por que o tráfego primeiro</h4>
+        <ul class="xlist">
+          <li>Leva a clínica direto para quem está perto e com dor</li>
+          <li>Mostra em números o que foi investido e o que voltou</li>
+          <li>Com uns R$ 600 por mês já se vê resultado em clientes da agência</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>Por que ajustar a vitrine em paralelo</h4>
+        <ul class="xlist">
+          <li>Thiago concordou que organizar o perfil é urgente</li>
+          <li>Com o perfil claro, o anúncio converte melhor</li>
+          <li>O filmmaker pode gravar num dia com quatro ou cinco pacientes de quiropraxia, para sair com depoimentos e explicações técnicas da Andreia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:20px">
+      <h4>Uma decisão que fica com a família</h4>
+      <p>Onde concentrar o esforço: Recreio, Realengo ou os dois. Thiago comentou que, agora, a prioridade é o Recreio, onde a clínica é nova e ainda está se tornando conhecida, enquanto Realengo já está estabelecido. O trabalho funciona em qualquer das duas regiões.</p>
+    </div>
+  </div>
+</section>
+
+<section id="autor" class="alt">
+  <div class="wrap">
+    <p class="label">Quem conduz</p>
+    <h2>João Marot — EmpresAtiva Digital</h2>
+    <div class="author">
+      <div>
+        <p style="font-size:15px;color:var(--body)">Agência de tráfego pago no Rio de Janeiro, no ar desde 2018, com foco em negócios locais. Trabalha com Meta Ads, Google Ads e Google Meu Negócio, com equipe fixa de gestão, design, web, CRM e inteligência artificial.</p>
+        <div class="metrics">
+          <div class="metric"><b>+250</b><span>negócios locais atendidos</span></div>
+          <div class="metric"><b>2018</b><span>agência no ar</span></div>
+          <div class="metric"><b>Equipe fixa</b><span>sem freelancers</span></div>
+        </div>
+      </div>
+      <div class="bq">“Não é você me pagar para não fazer nada. É pagar para colocar dinheiro no seu bolso.”<small>João Marot · reunião de 02/12/2026</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <p class="label">Perguntas frequentes</p>
+    <h2>Dúvidas que podem aparecer</h2>
+    <details style="margin-top:36px"><summary>Como vou saber se o dinheiro está voltando?</summary><p>Pelo painel em tempo real, pelo relatório de toda segunda-feira no grupo de WhatsApp e pela reunião mensal de fechamento. Nela mostramos quanto foi investido, quantos contatos chegaram e o que será melhorado.</p></details>
+    <details><summary>A verba de anúncio vem para a agência?</summary><p>Não. A verba é investida por vocês, à parte da mensalidade. Na reunião falamos em cerca de R$ 600 por mês para começar.</p></details>
+    <details><summary>A projeção é garantia de resultado?</summary><p>Não. É um cenário baseado no padrão de mercado, calculado com o valor da consulta de vocês. O resultado real depende dos anúncios, do atendimento e da margem da operação, e vamos medir tudo no painel.</p></details>
+    <details><summary>E se eu quiser começar só com o tráfego?</summary><p>É a Opção 1, por R$ 1.297 por mês, com a verba de anúncio à parte. O social media pode entrar depois.</p></details>
+    <details><summary>Preciso escolher entre Meta e Google?</summary><p>Na proposta, o tráfego roda em uma das duas plataformas. A escolha é feita junto com vocês, a partir do que a clínica precisa vender primeiro.</p></details>
+  </div>
+</section>
+
+<section class="final" id="proximos">
+  <div class="wrap">
+    <p class="label">Próximos passos</p>
+    <h2>Do envio à decisão</h2>
+    <p class="sub">Retorno combinado para sexta-feira, 04/12/2026, para saber o sim ou o não de vocês.</p>
+    <div class="steps">
+      <div class="card"><div class="n">01</div><h3>EmpresAtiva analisa o perfil</h3><p>Olhamos o Instagram da Físio Oliveira para ver a otimização e a qualidade da vitrine atual.</p></div>
+      <div class="card"><div class="n">02</div><h3>Thiago e Andreia avaliam</h3><p>Conversa em família para decidir qual opção contratar e em qual região concentrar o esforço.</p></div>
+      <div class="card"><div class="n">03</div><h3>Retorno na sexta-feira</h3><p>Dia 04/12/2026 retomamos o contato com o Thiago ou com a Andreia para ouvir o posicionamento de vocês.</p></div>
+    </div>
+    <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</section>
+
+<footer>EmpresAtiva Digital · Proposta Físio Oliveira · Rio de Janeiro · 2026</footer>
+
+</body>
+</html>
