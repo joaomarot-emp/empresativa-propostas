@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Proposta · Dirceu Paigel Shopping · EmpresAtiva</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0B0B; --panel:#121713; --green:#15251B; --line:#232421; --line2:#222A23;
+  --accent:#B26936; --accent-hi:#D4915A; --text:#F3F3F3; --body:#D6D1C6; --muted:#A6A6A6; --dim:#6E726B;
+  --sans:'Poppins',Arial,Helvetica,sans-serif; --mono:'Space Mono','Courier New',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--body);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1080px,88vw);margin:0 auto}
+section{padding:96px 0}
+h1,h2,h3{color:var(--text);font-family:var(--sans)}
+h1{font-weight:800;text-transform:uppercase;font-size:clamp(36px,5.6vw,66px);line-height:1.05;letter-spacing:-.01em;max-width:17ch}
+h1 em,h2 em{font-style:normal;color:var(--accent)}
+h2{font-weight:800;text-transform:uppercase;font-size:clamp(28px,4vw,44px);line-height:1.08;margin-bottom:18px;max-width:20ch}
+h3{font-weight:700;font-size:18px;line-height:1.3}
+.label{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.label::before{content:"";width:26px;height:1px;background:var(--accent)}
+.sub{color:var(--body);max-width:58ch;font-size:17px;margin-bottom:44px}
+.top{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-weight:800;font-size:14px;letter-spacing:.02em;text-transform:uppercase;color:var(--text)}
+.logo b{color:var(--accent)}
+.btn{display:inline-block;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:13px 22px;border:1px solid var(--accent);background:var(--accent);color:#0B0B0B;border-radius:2px;transition:filter .15s}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:transparent;border-color:#3A3B38;color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent)}
+.hero{padding:104px 0 88px;background:
+  linear-gradient(rgba(21,37,27,.35) 1px,transparent 1px) 0 0/64px 64px,
+  linear-gradient(90deg,rgba(21,37,27,.35) 1px,transparent 1px) 0 0/64px 64px,
+  radial-gradient(ellipse at 70% 0%,rgba(21,37,27,.9),transparent 60%),var(--bg)}
+.hero p.lede{font-size:18px;max-width:52ch;margin:26px 0 32px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.note{font-family:var(--mono);font-size:12px;color:var(--dim);line-height:1.7}
+.alt{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:28px 24px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;color:var(--accent);line-height:1.1}
+.stat span{font-size:13px;color:var(--muted);display:block;margin-top:6px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.cards.three{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:26px}
+.card .n{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:14px}
+.card p{font-size:14.5px;color:var(--muted);margin-top:8px}
+.quote{border-left:3px solid var(--accent);padding:6px 0 6px 24px;margin-top:44px;font-size:clamp(19px,2.2vw,24px);font-weight:600;color:var(--text);line-height:1.45;max-width:46ch}
+.quote span{color:var(--accent-hi)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line2);border-radius:3px;padding:30px}
+.panel.hi{border-color:#4A3322}
+.panel h4{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin-bottom:18px}
+.panel.hi h4{color:var(--accent-hi)}
+.panel p{font-size:14.5px;color:var(--muted)}
+.panel p+p{margin-top:12px}
+.steps6{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:22px}
+.step .n{font-family:var(--mono);color:var(--accent);font-size:13px;margin-bottom:8px}
+.step p{font-size:14px;color:var(--muted);margin-top:6px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.item{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:20px}
+.item .n{font-family:var(--mono);color:var(--accent);font-size:13px;padding-top:2px}
+.item p{font-size:14px;color:var(--muted);margin-top:4px}
+.plan .price{font-size:44px;font-weight:800;color:var(--text);line-height:1;margin:6px 0 6px}
+.plan .price small{font-size:14px;font-weight:400;color:var(--muted)}
+.plan .fee{font-family:var(--mono);font-size:12px;color:var(--dim);margin-bottom:18px}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.plan li{position:relative;padding-left:20px;font-size:14.5px;color:var(--body)}
+.plan li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+.badge{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#0B0B0B;background:var(--accent);padding:4px 10px;border-radius:2px;margin-bottom:14px}
+.badge.off{background:#26302A;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:14px 10px;border-top:1px solid var(--line);vertical-align:top;text-align:left}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border-top:none}
+td+td,th+th{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--text)}
+tr.t td{font-weight:700;color:var(--accent-hi)}
+.tablewrap{overflow-x:auto}
+.cta-card{background:var(--green);border:1px solid #2C4434;border-radius:3px;padding:32px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.cta-card .price{font-size:clamp(34px,4.4vw,48px);font-weight:800;color:var(--text);line-height:1}
+.cta-card .price small{font-size:14px;font-weight:400;color:var(--muted)}
+.cta-card p{font-size:13px;color:var(--muted)}
+.cta-card .btn{text-align:center;margin-top:8px}
+.inv{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:stretch}
+.author{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center}
+.metrics{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap}
+.metric{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:14px 20px}
+.metric b{display:block;font-size:24px;font-weight:800;color:var(--accent)}
+.metric span{font-size:12px;color:var(--muted)}
+.bq{background:var(--green);border-left:3px solid var(--accent);padding:26px 28px;font-size:17px;font-weight:600;color:var(--text);line-height:1.5}
+.xlist{list-style:none;display:flex;flex-direction:column}
+.xlist li{padding:12px 0 12px 24px;border-top:1px solid var(--line);font-size:14.5px;position:relative}
+.xlist li:first-child{border-top:none}
+.xlist li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-weight:600;color:var(--text);font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-family:var(--mono);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--muted);font-size:14.5px;max-width:64ch}
+.final{text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(21,37,27,.95),var(--bg) 70%);padding:104px 0 96px}
+.final .label{justify-content:center}
+.final .label::before{display:none}
+.final h2{margin-left:auto;margin-right:auto;max-width:18ch}
+.final .sub{margin-left:auto;margin-right:auto}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left;margin:0 0 40px}
+.valid{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--accent-hi);border:1px solid #4A3322;padding:10px 16px;border-radius:2px;margin-bottom:28px}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);line-height:1.8}
+@media (max-width:860px){
+  section{padding:68px 0}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:none;padding-left:0}
+  .stat{border-top:1px solid var(--line)} .stat:nth-child(-n+2){border-top:none}
+  .cards,.cards.three,.two,.items,.inv,.author,.steps3,.steps6{grid-template-columns:1fr}
+}
+@media print{.top{position:static}.btn{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">EmpresAtiva <b>Digital</b></div>
+    <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <p class="label">Proposta comercial · Dirceu Paigel Shopping</p>
+    <h1>Demanda previsível para a sua operação <em>em Vitória</em></h1>
+    <p class="lede">Para Dirceu Paigel. Tráfego pago, atendente com IA e CRM em uma estrutura só: cada lead rastreado, classificado e entregue no WhatsApp pronto para conversão.</p>
+    <div class="cta">
+      <a class="btn" href="#investimento">Ver investimento</a>
+      <a class="btn ghost" href="#projecao">Ver a projeção</a>
+    </div>
+    <p class="note">Proposta de 08/12/2026 · Vitória/ES · Válida até terça-feira, 15/12/2026</p>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>+250</b><span>negócios locais atendidos</span></div>
+    <div class="stat"><b>2018</b><span>agência no ar</span></div>
+    <div class="stat"><b>Meta + Google</b><span>e Google Meu Negócio</span></div>
+    <div class="stat"><b>10 dias úteis</b><span>para o sistema completo no ar, após pagamento e acessos</span></div>
+  </div>
+</div>
+
+<section id="diagnostico">
+  <div class="wrap">
+    <p class="label">O diagnóstico</p>
+    <h2>Você investe em marketing. O resultado não chega.</h2>
+    <p class="sub">O que olhamos no seu negócio e na sua região antes de propor qualquer coisa.</p>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h3>Duas marcas misturadas no Google</h3><p>O site paigelcabelos.com.br aparece ligado ao seu nome, com produtos esgotados e carrinho zerado, e passa uma impressão ruim a quem pesquisa por você.</p></div>
+      <div class="card"><div class="n">02</div><h3>O mercado reclama de promessa não cumprida</h3><p>Cabelo diferente do prometido e loja que some depois da venda são as queixas mais comuns sobre concorrentes em Vitória.</p></div>
+      <div class="card"><div class="n">03</div><h3>Concorrentes só falam de preço</h3><p>Ninguém anuncia prótese capilar com confecção própria, que dura até 3 anos. É o seu diferencial.</p></div>
+      <div class="card"><div class="n">04</div><h3>O gargalo é o atendimento</h3><p>Tráfego sem equipe de atendimento e suporte preparada não vira venda.</p></div>
+    </div>
+    <div class="quote">Não é falta de produto. Não é falta de esforço. <span>É falta de sistema.</span></div>
+  </div>
+</section>
+
+<section class="alt" id="metodo">
+  <div class="wrap">
+    <p class="label">O método</p>
+    <h2>Demanda previsível, em seis etapas</h2>
+    <p class="sub">Sistema integrado que gera, rastreia e classifica leads, e devolve ao anúncio quem realmente compra.</p>
+    <div class="steps6">
+      <div class="step"><div class="n">01 · Atrair</div><h3>Campanhas no Meta ou Google</h3><p>Direcionadas ao público certo, no momento certo. Sem dispersão.</p></div>
+      <div class="step"><div class="n">02 · Capturar</div><h3>Landing page com triagem</h3><p>Cada lead registrado por origem. Rastreabilidade total.</p></div>
+      <div class="step"><div class="n">03 · Alertar</div><h3>Aviso imediato no WhatsApp</h3><p>Lead chegou, você recebe na hora. Tempo de resposta é conversão.</p></div>
+      <div class="step"><div class="n">04 · Classificar</div><h3>IA lê a conversa</h3><p>Separa oportunidade real de lead frio antes do contato humano.</p></div>
+      <div class="step"><div class="n">05 · Medir</div><h3>Painel e fechamento mensal</h3><p>Oportunidades, custo e ritmo contra a meta. Sem achismo.</p></div>
+      <div class="step"><div class="n">06 · Escalar</div><h3>Qualificados voltam ao anúncio</h3><p>No Meta e no Google, o algoritmo passa a buscar quem fecha.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projecao">
+  <div class="wrap">
+    <p class="label">Projeção para o seu negócio</p>
+    <h2>A conta, com os números que conversamos</h2>
+    <p class="sub">Ticket médio informado por você (próteses e perucas), referência de mercado do nicho de beleza e estética, e o fee da EmpresAtiva já dentro da conta.</p>
+    <div class="panel">
+      <div class="tablewrap">
+        <table>
+          <tr><th>Item</th><th>Cenário base</th><th>Cenário conservador<br>(metade das vendas)</th></tr>
+          <tr><td>Investimento em anúncios por mês</td><td>R$ 1.000</td><td>R$ 1.000</td></tr>
+          <tr><td>Custo por lead estimado</td><td>R$ 10</td><td>R$ 10</td></tr>
+          <tr><td>Leads por mês</td><td>100</td><td>100</td></tr>
+          <tr><td>Qualificados (referência do nicho: 22,4%)</td><td>22</td><td>22</td></tr>
+          <tr><td>Vendas por mês (36,3% dos qualificados)</td><td>8</td><td>4</td></tr>
+          <tr><td>Ticket médio</td><td>R$ 3.000</td><td>R$ 3.000</td></tr>
+          <tr><td>Retorno em vendas por mês</td><td>R$ 24.000</td><td>R$ 12.000</td></tr>
+          <tr><td>Fee EmpresAtiva, Nível 2</td><td>R$ 1.897</td><td>R$ 1.897</td></tr>
+          <tr><td>Custo total por mês (fee + verba de mídia)</td><td>R$ 2.897</td><td>R$ 2.897</td></tr>
+          <tr class="t"><td>Retorno sobre o custo total</td><td>8,3 vezes</td><td>4,1 vezes</td></tr>
+        </table>
+      </div>
+      <p class="note" style="margin-top:18px">A projeção é um cenário calculado com referências de mercado e com o ticket informado por você. Não é garantia de resultado. A verba de R$ 1.000 é o exemplo apresentado na reunião, e a margem de contribuição ainda não foi informada, por isso o lucro não está estimado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="entrega">
+  <div class="wrap">
+    <p class="label">A entrega</p>
+    <h2>O que você leva na operação</h2>
+    <p class="sub">Uma equipe completa, não uma pessoa só, com relatório e fechamento todo mês.</p>
+    <div class="items">
+      <div class="item"><div class="n">01</div><div><h3>Landing page</h3><p>Página de conversão com rastreamento de origem em cada lead.</p></div></div>
+      <div class="item"><div class="n">02</div><div><h3>Criativos</h3><p>Designer especializada: card, story, carrossel e vídeo.</p></div></div>
+      <div class="item"><div class="n">03</div><div><h3>Classificação inteligente</h3><p>IA separa oportunidade real de lead frio automaticamente.</p></div></div>
+      <div class="item"><div class="n">04</div><div><h3>Alerta de lead</h3><p>Notificação imediata no WhatsApp.</p></div></div>
+      <div class="item"><div class="n">05</div><div><h3>Painel ao vivo</h3><p>Oportunidades, qualificação e ritmo contra a meta em tempo real.</p></div></div>
+      <div class="item"><div class="n">06</div><div><h3>Fechamento mensal</h3><p>Relatório do ciclo comparado ao benchmark do seu nicho.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="planos">
+  <div class="wrap">
+    <p class="label">Os níveis</p>
+    <h2>Nível 2 recomendado. Nível 1 como alternativa.</h2>
+    <p class="sub">Você pediu os dois por escrito. O Nível 2 resolve o seu maior gargalo, o atendimento. O Nível 1 entra como alternativa.</p>
+    <div class="two">
+      <div class="panel plan hi">
+        <span class="badge">Recomendado para o seu negócio</span>
+        <h3>Nível 2 · Operação</h3>
+        <div class="price">R$ 1.897 <small>/ mês</small></div>
+        <p class="fee">Verba de mídia gerida no fee: até R$ 1.500/mês, paga por você à plataforma. Excedente: +20%.</p>
+        <ul>
+          <li>Todo o Nível 1, ativo e integrado</li>
+          <li>CRM EmpresAtiva: funil visual, histórico e WhatsApp, com acesso para o seu time</li>
+          <li>Atendente IA: responde, qualifica e agenda fora do horário</li>
+          <li>Retorno dos qualificados ao Meta e ao Google</li>
+          <li>Painel Criativo × Funil: o que gera venda, não só lead</li>
+          <li>Playbook comercial, treinamento inicial do time e fila de leads parados</li>
+        </ul>
+      </div>
+      <div class="panel plan">
+        <span class="badge off">Alternativa solicitada na reunião</span>
+        <h3>Nível 1 · Reconhecimento</h3>
+        <div class="price">R$ 1.297 <small>/ mês</small></div>
+        <p class="fee">Verba de mídia gerida no fee: até R$ 1.500/mês, paga por você à plataforma. Excedente: +20%.</p>
+        <ul>
+          <li>Tráfego pago em 1 plataforma, Meta ou Google</li>
+          <li>Landing page com rastreamento de origem e criativos por designer especializada</li>
+          <li>WhatsApp integrado: alerta de lead e resposta automática</li>
+          <li>Classificação inteligente: IA lendo e classificando cada conversa</li>
+          <li>Painel ao vivo e relatório mensal comparado ao benchmark do nicho</li>
+          <li>Atendente IA e CRM não estão inclusos (atendente IA: +R$ 297)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:20px">
+      <h4>Comparativo</h4>
+      <div class="tablewrap">
+        <table>
+          <tr><th>Entregável</th><th>Nível 1</th><th>Nível 2</th></tr>
+          <tr><td>Plataformas de anúncio</td><td>1 (+R$ 597 pela 2ª)</td><td>1 (+R$ 597 pela 2ª)</td></tr>
+          <tr><td>CRM EmpresAtiva com acesso próprio</td><td>—</td><td>Sim</td></tr>
+          <tr><td>Atendente IA fora do horário</td><td>+R$ 297</td><td>Sim</td></tr>
+          <tr><td>Devolução de qualificados ao algoritmo</td><td>—</td><td>Sim</td></tr>
+          <tr><td>Playbook comercial e treinamento inicial do time</td><td>—</td><td>Sim</td></tr>
+          <tr><td>Google Business Profile</td><td>+R$ 297</td><td>+R$ 297</td></tr>
+          <tr><td>Social media essencial (4 posts por mês)</td><td>+R$ 297</td><td>+R$ 297</td></tr>
+          <tr class="t"><td>Fee mensal EmpresAtiva</td><td>R$ 1.297</td><td>R$ 1.897</td></tr>
+        </table>
+      </div>
+      <p class="note" style="margin-top:16px">Valores mensais desta proposta: Nível 1, R$ 1.297; Nível 2, R$ 1.897. Estes são os valores que valem.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="investimento">
+  <div class="wrap">
+    <p class="label">Investimento</p>
+    <h2>O que você paga e o que é verba de mídia</h2>
+    <p class="sub">Dois valores separados: o fee da EmpresAtiva e a verba de anúncios, que você paga direto à plataforma.</p>
+    <div class="inv">
+      <div class="panel">
+        <h4>Condições do contrato</h4>
+        <ul class="xlist">
+          <li><b style="color:var(--text)">Compromisso:</b> contrato de 6 meses, tempo para o sistema amadurecer e entregar resultado sustentável.</li>
+          <li><b style="color:var(--text)">Início:</b> primeira mensalidade paga na assinatura. A operação entra em campo em até 2 dias úteis após a confirmação.</li>
+          <li><b style="color:var(--text)">Taxa de implantação:</b> R$ 997, isenta no contrato de 6 meses. Cobrada na modalidade mensal.</li>
+          <li><b style="color:var(--text)">Modalidade mensal:</b> sem prazo de compromisso, com acréscimo de 35% sobre o nível escolhido.</li>
+          <li><b style="color:var(--text)">Verba de mídia:</b> paga por você à plataforma. O fee cobre a gestão de até R$ 1.500/mês. Excedente: +20%.</li>
+          <li><b style="color:var(--text)">Renovação e saída:</b> após os 6 meses, renovação automática por mais 180 dias, salvo aviso com 30 dias de antecedência do fim do período. Rescisão antes do fim do prazo: aviso de 30 dias e multa de 20% sobre as mensalidades restantes. Na saída antecipada, a taxa de implantação não se soma à multa.</li>
+          <li><b style="color:var(--text)">Seus dados:</b> contas de anúncio, dados e histórico pertencem a você, exportáveis a qualquer momento.</li>
+        </ul>
+      </div>
+      <div class="cta-card">
+        <p class="label">Nível recomendado</p>
+        <div class="price">R$ 1.897 <small>/ mês</small></div>
+        <p>Nível 2, com CRM, atendente IA e playbook comercial. A alternativa, o Nível 1, custa R$ 1.297 por mês. Verba de mídia à parte.</p>
+        <p><b style="color:var(--text)">Garantia de implantação:</b> sistema completo no ar em até 10 dias úteis após a confirmação do pagamento e a liberação completa dos acessos. Se atrasarmos por responsabilidade nossa, o mês em curso é creditado na mensalidade seguinte.</p>
+        <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar com o João</a>
+      </div>
+    </div>
+    <p class="note" style="margin-top:22px">Reforços opcionais: 2ª plataforma de anúncio +R$ 597 · atendente IA +R$ 297 (já incluso no Nível 2) · Google Business Profile +R$ 297 · social media essencial +R$ 297. Não garantimos resultado: garantimos execução, rastreio e correção.</p>
+  </div>
+</section>
+
+<section id="autor">
+  <div class="wrap">
+    <p class="label">Quem conduz</p>
+    <h2>João Marot — EmpresAtiva Digital</h2>
+    <div class="author">
+      <div>
+        <p style="font-size:15px;color:var(--body)">Agência de tráfego pago no Rio de Janeiro, no ar desde 2018, com foco em negócios locais. Você não contrata um freelancer: ativa uma equipe com gestor de tráfego (Meta e Google), designer, web designer, especialista em CRM, em IA e em Google Meu Negócio.</p>
+        <div class="metrics">
+          <div class="metric"><b>+250</b><span>negócios locais atendidos</span></div>
+          <div class="metric"><b>2018</b><span>agência no ar</span></div>
+          <div class="metric"><b>Meta + Google</b><span>e Google Meu Negócio</span></div>
+        </div>
+      </div>
+      <div class="bq">Você não contrata um freelancer. Você ativa uma equipe completa, em operação.</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <p class="label">Antes de decidir</p>
+    <h2>Dúvidas comuns</h2>
+    <details style="margin-top:36px"><summary>Já tentei tráfego e não deu certo.</summary><p>Você rodou anúncio, mas não operou um sistema. O problema nunca foi o clique, foi o que veio depois dele: atendimento, classificação e retorno ao algoritmo.</p></details>
+    <details><summary>Preciso analisar com a administradora.</summary><p>Correto. Você recebe esta proposta por escrito, e combinamos uma conversa de retorno com você e a administradora para a decisão sair com os dados na mão.</p></details>
+    <details><summary>E se não gerar resultado?</summary><p>Cada real é rastreado. O que não performa é identificado e corrigido no acompanhamento. Não prometemos resultado: entregamos execução, rastreio e correção.</p></details>
+    <details><summary>Não sei se estou pronto.</summary><p>O método foi pensado para operações sem equipe de marketing. Nós implantamos e executamos. A sua parte é atender bem os leads que chegam.</p></details>
+    <p class="note" style="margin-top:24px">Para quem a proposta serve: faturamento acima de R$ 20 mil por mês, atendimento por WhatsApp e meta clara de crescimento.</p>
+  </div>
+</section>
+
+<section class="final" id="proximos">
+  <div class="wrap">
+    <p class="label">Próximos passos</p>
+    <h2>Da proposta à decisão</h2>
+    <p class="sub">Três passos, com data para o retorno.</p>
+    <div class="steps3">
+      <div class="card"><div class="n">01</div><h3>Você analisa</h3><p>Leia a proposta com calma e converse com a administradora. Qualquer dúvida, é só chamar no WhatsApp.</p></div>
+      <div class="card"><div class="n">02</div><h3>Conversa de retorno</h3><p>Quinta-feira, 10/12/2026, às 12h, com você e a administradora, para tirar dúvidas e decidir o nível.</p></div>
+      <div class="card"><div class="n">03</div><h3>Contrato e início</h3><p>Contrato assinado e primeira mensalidade confirmada: operação em campo em até 2 dias úteis e sistema completo em até 10 dias úteis.</p></div>
+    </div>
+    <p class="valid">Proposta válida até terça-feira, 15/12/2026</p><br>
+    <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</section>
+
+<footer>EmpresAtiva Digital · Proposta para Dirceu Paigel Shopping · 08/12/2026<br>Av. das Américas 12.900 · Sala 403B · Recreio dos Bandeirantes · Rio de Janeiro/RJ</footer>
+
+</body>
+</html>
