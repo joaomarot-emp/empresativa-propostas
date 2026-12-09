@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta · Ima Supermercado · EmpresAtiva</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0B0B; --panel:#121713; --green:#15251B; --line:#232421; --line2:#222A23;
+  --accent:#B26936; --accent-hi:#D4915A; --text:#F3F3F3; --body:#D6D1C6; --muted:#A6A6A6; --dim:#6E726B;
+  --sans:'Poppins',Arial,Helvetica,sans-serif; --mono:'Space Mono','Courier New',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--body);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1080px,88vw);margin:0 auto}
+section{padding:96px 0}
+h1,h2,h3{color:var(--text);font-family:var(--sans)}
+h1{font-weight:800;text-transform:uppercase;font-size:clamp(38px,6vw,72px);line-height:1.04;letter-spacing:-.01em;max-width:15ch}
+h1 em,h2 em{font-style:normal;color:var(--accent)}
+h2{font-weight:800;text-transform:uppercase;font-size:clamp(28px,4vw,46px);line-height:1.08;letter-spacing:-.005em;max-width:18ch;margin-bottom:18px}
+h3{font-weight:700;font-size:18px;line-height:1.3}
+.label{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.label::before{content:"";width:26px;height:1px;background:var(--accent)}
+.sub{color:var(--body);max-width:56ch;font-size:17px;margin-bottom:44px}
+.top{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-weight:800;font-size:14px;letter-spacing:.02em;text-transform:uppercase;color:var(--text)}
+.logo b{color:var(--accent)}
+.btn{display:inline-block;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:13px 22px;border:1px solid var(--accent);background:var(--accent);color:#0B0B0B;border-radius:2px;transition:filter .15s}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:transparent;border-color:#3A3B38;color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent)}
+.hero{padding:104px 0 88px;background:
+  linear-gradient(rgba(21,37,27,.35) 1px,transparent 1px) 0 0/64px 64px,
+  linear-gradient(90deg,rgba(21,37,27,.35) 1px,transparent 1px) 0 0/64px 64px,
+  radial-gradient(ellipse at 70% 0%,rgba(21,37,27,.9),transparent 60%),var(--bg)}
+.hero p.lede{font-size:18px;max-width:52ch;margin:26px 0 32px;color:var(--body)}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.note{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.stats{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:28px 24px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{display:block;font-size:clamp(26px,3vw,34px);font-weight:800;color:var(--accent);line-height:1.1}
+.stat span{font-size:13px;color:var(--muted);display:block;margin-top:6px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:26px}
+.card .n{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:14px}
+.card p{font-size:14.5px;color:var(--muted);margin-top:8px}
+.quote{border-left:3px solid var(--accent);padding:6px 0 6px 24px;margin-top:44px;font-size:clamp(19px,2.2vw,24px);font-weight:600;color:var(--text);line-height:1.45;max-width:46ch}
+.quote span{color:var(--accent-hi)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line2);border-radius:3px;padding:30px}
+.panel.hi{border-color:#4A3322}
+.panel h4{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin-bottom:18px}
+.panel.hi h4{color:var(--accent-hi)}
+.panel p{font-size:14.5px;color:var(--muted)}
+.panel p+p{margin-top:12px}
+/* comparativo */
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 0 14px;font-weight:400}
+.cmp th:last-child{color:var(--accent-hi)}
+.cmp td{padding:15px 12px 15px 0;border-top:1px solid var(--line);vertical-align:top;color:var(--muted)}
+.cmp td:first-child{color:var(--text);font-weight:600;width:28%}
+.cmp td:last-child{color:var(--text)}
+.cmp td:last-child b{color:var(--accent-hi)}
+.grp{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:34px 0 4px}
+.tl{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--line)}
+.tl .tag{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}
+.tl .tag b{display:block;font-family:var(--sans);font-size:22px;letter-spacing:0;color:var(--text);font-weight:800;margin-top:4px}
+.tl p{font-size:14.5px;color:var(--muted);margin-top:6px;max-width:62ch}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.item{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:20px}
+.item .n{font-family:var(--mono);color:var(--accent);font-size:13px;padding-top:2px}
+.item p{font-size:14px;color:var(--muted);margin-top:4px}
+.plan .price{font-size:44px;font-weight:800;color:var(--text);line-height:1;margin:6px 0 18px}
+.plan .price small{font-size:14px;font-weight:400;color:var(--muted)}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.plan li{position:relative;padding-left:20px;font-size:14.5px;color:var(--body)}
+.plan li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+.badge{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#0B0B0B;background:var(--accent);padding:4px 10px;border-radius:2px;margin-bottom:14px}
+.badge.off{background:#26302A;color:var(--muted)}
+table.inv{width:100%;border-collapse:collapse;font-size:14.5px}
+table.inv td{padding:13px 0;border-top:1px solid var(--line);vertical-align:top}
+table.inv tr:first-child td{border-top:none}
+table.inv td+td{text-align:right;font-variant-numeric:tabular-nums;color:var(--text);white-space:nowrap;padding-left:14px}
+table.inv td small{display:block;color:var(--dim);font-size:12.5px}
+table.inv tr.t td{font-weight:700;color:var(--accent-hi);font-size:16px}
+/* simulador */
+.sim{display:grid;grid-template-columns:1fr 1.25fr;gap:20px;align-items:start}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-size:13px;color:var(--text);font-weight:600}
+.field small{font-size:12px;color:var(--dim)}
+.field input,.field select{background:var(--bg);border:1px solid #33352F;border-radius:3px;color:var(--text);font-family:var(--sans);font-size:16px;padding:11px 14px;width:100%}
+.field input:focus,.field select:focus{outline:none;border-color:var(--accent)}
+.res{width:100%;border-collapse:collapse;font-size:14px}
+.res th{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400;text-align:right;padding:0 0 12px 8px}
+.res th:first-child{text-align:left;padding-left:0}
+.res td{padding:12px 0 12px 8px;border-top:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;color:var(--text)}
+.res td:first-child{text-align:left;color:var(--muted);padding-left:0}
+.res tr.k td{color:var(--accent-hi);font-weight:700}
+.res th.mid,.res td.mid{color:var(--accent-hi)}
+.read{margin-top:18px;background:var(--green);border-left:3px solid var(--accent);padding:16px 18px;font-size:14px;color:var(--text);line-height:1.55}
+.author{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center}
+.metrics{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap}
+.metric{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:14px 20px}
+.metric b{display:block;font-size:26px;font-weight:800;color:var(--accent)}
+.metric span{font-size:12px;color:var(--muted)}
+.bq{background:var(--green);border-left:3px solid var(--accent);padding:26px 28px;font-size:17px;font-weight:600;color:var(--text);line-height:1.5}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-weight:600;color:var(--text);font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-family:var(--mono);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--muted);font-size:14.5px;max-width:64ch}
+.final{text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(21,37,27,.95),var(--bg) 70%);padding:104px 0 96px}
+.final .label{justify-content:center}
+.final .label::before{display:none}
+.final h2{margin-left:auto;margin-right:auto;max-width:16ch}
+.final .sub{margin-left:auto;margin-right:auto}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left;margin:0 0 40px}
+.steps .card h3{font-size:16px}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+@media (max-width:860px){
+  section{padding:68px 0}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:none;padding-left:0}
+  .stat{border-top:1px solid var(--line)} .stat:nth-child(-n+2){border-top:none}
+  .cards,.two,.items,.author,.steps,.sim{grid-template-columns:1fr}
+  .tl{grid-template-columns:1fr;gap:8px}
+  .cmp td:first-child{width:34%}
+}
+@media print{.top{position:static}.btn{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">EmpresAtiva <b>Digital</b></div>
+    <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <p class="label">Proposta comercial · Ima Supermercado · Itaguaí</p>
+    <h1>Mais pedidos no <em>iFood</em>, com número na mesa toda semana</h1>
+    <p class="lede">Um plano para o Ima Supermercado vender mais pelo iFood: loja bem montada dentro do app, anúncio levando a vizinhança até ela, conteúdo profissional toda semana e um relatório que mostra quantos pedidos entraram.</p>
+    <div class="cta">
+      <a class="btn" href="#simulador">Simular os números</a>
+      <a class="btn ghost" href="#investimento">Ver investimento</a>
+    </div>
+    <p class="note">Proposta de 09/12/2026 · Válida até 15/12/2026</p>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>+34%</b><span>Crescimento dos pedidos de supermercado no iFood no último ano</span></div>
+    <div class="stat"><b>1 em 3</b><span>Clientes que pedem comida no iFood também compram mercado, farmácia ou bebida no app</span></div>
+    <div class="stat"><b>12 artes</b><span>Por mês, com 3 publicações por semana</span></div>
+    <div class="stat"><b>Toda semana</b><span>Pedidos, ticket e custo por pedido acompanhados</span></div>
+  </div>
+</div>
+
+<section id="diagnostico">
+  <div class="wrap">
+    <p class="label">O ponto de partida</p>
+    <h2>O mercado já está no iFood. A loja precisa aparecer</h2>
+    <p class="sub">O consumidor de Itaguaí já faz compra de mercado pelo celular. O que define quem recebe esse pedido é a posição da loja dentro do app e a frequência com que ela aparece para o morador da região.</p>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h3>O app escolhe quem aparece</h3><p>O iFood ordena as lojas por distância, taxa e tempo de entrega, catálogo, avaliações, cancelamentos, promoções e anúncios. Loja com catálogo fraco perde posição mesmo estando perto.</p></div>
+      <div class="card"><div class="n">02</div><h3>Postar não é vender</h3><p>Conteúdo bonito no feed ajuda a marca, mas o que paga a conta é pedido. Cada publicação e cada anúncio precisam ter um destino claro: a loja do Ima no iFood.</p></div>
+      <div class="card"><div class="n">03</div><h3>Sem número, não dá para decidir</h3><p>Sem acompanhar pedidos, ticket médio, clientes novos e recorrentes, não dá para saber o que funcionou nem onde colocar mais verba.</p></div>
+    </div>
+    <div class="quote">O objetivo deste plano é um só: <span>aumentar as vendas do Ima pelo iFood</span>, com cada real investido acompanhado em pedido.</div>
+    <p class="note" style="margin-top:28px">Dados do iFood: Pulso do Brasil (iFood Ads e Opinion Box) e resultados divulgados pela empresa em 2026.</p>
+  </div>
+</section>
+
+<section id="comparativo" style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <p class="label">Lado a lado</p>
+    <h2>O mesmo escopo, com mais entrega e foco em venda</h2>
+    <p class="sub">Comparação com o escopo que o Ima tem hoje, item a item.</p>
+    <div class="panel" style="background:var(--bg)">
+      <table class="cmp">
+        <tr><th>Item</th><th>Contrato atual</th><th>EmpresAtiva</th></tr>
+        <tr><td>Vídeos</td><td>4 por mês</td><td><b>Captação com filmmaker</b>: 8 a 12 conteúdos a cada 2 meses</td></tr>
+        <tr><td>Artes e carrosséis</td><td>3 por mês</td><td><b>3 por semana</b>, cerca de 12 por mês</td></tr>
+        <tr><td>Gestão do feed</td><td>Sim</td><td>Sim</td></tr>
+        <tr><td>Tráfego pago</td><td>Sim</td><td>Sim, com o anúncio levando direto à loja no iFood</td></tr>
+        <tr><td>Loja no iFood</td><td>Não consta</td><td><b>Gestão da loja</b>: catálogo, fotos, categorias, promoções e iFood Ads</td></tr>
+        <tr><td>Métricas</td><td>Não consta</td><td><b>Relatório semanal</b> de pedidos, ticket, custo por pedido e clientes recorrentes</td></tr>
+        <tr><td>Investimento mensal</td><td>R$ 3.000</td><td><b>A partir de R$ 2.594</b></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="plano">
+  <div class="wrap">
+    <p class="label">O plano</p>
+    <h2>Quatro frentes, um destino: o pedido</h2>
+    <p class="sub">Tudo o que for produzido aponta para a loja do Ima no iFood.</p>
+
+    <div class="tl"><div class="tag">Frente 1<b>Loja no iFood</b></div><div><h3>Montar a vitrine dentro do app</h3><p>A equipe assume o painel da loja: catálogo organizado por categoria, foto nos produtos que mais vendem, descrições claras, promoções da semana e campanhas no iFood Ads. É o que melhora a posição do Ima quando o morador abre o app.</p></div></div>
+    <div class="tl"><div class="tag">Frente 2<b>Anúncio local</b></div><div><h3>Levar a vizinhança até a loja</h3><p>Anúncios no Meta (Instagram e Facebook) só para quem está no raio de entrega, com a oferta da semana e um botão que abre direto a loja do Ima no iFood.</p></div></div>
+    <div class="tl"><div class="tag">Frente 3<b>Conteúdo</b></div><div><h3>Filmmaker e artes da semana</h3><p>Captação profissional a cada 2 meses (açougue, hortifrúti, padaria, ofertas e bastidores) e 3 publicações por semana com as ofertas. O mesmo material alimenta o feed e os anúncios.</p></div></div>
+    <div class="tl"><div class="tag">Frente 4<b>Número semanal</b></div><div><h3>Medir para escalar</h3><p>Toda semana: pedidos, ticket médio, custo por pedido, clientes novos e recorrentes. O que trouxe pedido recebe mais verba. O que não trouxe sai.</p></div></div>
+  </div>
+</section>
+
+<section id="simulador" style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <p class="label">Simulador</p>
+    <h2>Coloque os números do Ima e veja a conta</h2>
+    <p class="sub">Os campos vêm com valores de exemplo. Troque pelos números reais da loja para ver a projeção. É um cenário, não uma garantia de resultado.</p>
+    <div class="sim">
+      <div class="panel" style="background:var(--bg)">
+        <h4>Números da loja</h4>
+        <div class="field"><label for="ticket">Ticket médio no iFood (R$)</label><input id="ticket" type="number" min="1" step="1" value="100"><small>Valor médio de cada pedido</small></div>
+        <div class="field"><label for="margem">Margem bruta média (%)</label><input id="margem" type="number" min="1" max="100" step="1" value="25"><small>Quanto sobra de cada venda, antes das despesas fixas</small></div>
+        <div class="field"><label for="verba">Verba de anúncio por mês (R$)</label><input id="verba" type="number" min="0" step="50" value="1500"><small>Investida à parte, direto nas plataformas</small></div>
+        <div class="field"><label for="cpc">Custo por visita à loja (R$)</label><input id="cpc" type="number" min="0.1" step="0.1" value="1"><small>Estimativa ajustável; o número real aparece no primeiro mês</small></div>
+        <div class="field"><label for="opcao">Opção de plano</label>
+          <select id="opcao"><option value="2594">Opção A · R$ 2.594/mês</option><option value="2891">Opção B · R$ 2.891/mês</option></select></div>
+      </div>
+      <div class="panel hi" style="background:var(--bg)">
+        <h4>Projeção mensal de pedidos novos</h4>
+        <table class="res">
+          <tr><th>&nbsp;</th><th>Conservador</th><th class="mid">Varejo</th><th>Otimista</th></tr>
+          <tr><td>Taxa visita → pedido</td><td>1,84%</td><td class="mid">3,67%</td><td>5,51%</td></tr>
+          <tr><td>Visitas à loja</td><td id="v1">-</td><td class="mid" id="v2">-</td><td id="v3">-</td></tr>
+          <tr><td>Pedidos novos</td><td id="p1">-</td><td class="mid" id="p2">-</td><td id="p3">-</td></tr>
+          <tr><td>Faturamento</td><td id="f1">-</td><td class="mid" id="f2">-</td><td id="f3">-</td></tr>
+          <tr><td>Lucro bruto</td><td id="l1">-</td><td class="mid" id="l2">-</td><td id="l3">-</td></tr>
+          <tr><td>Investimento total</td><td id="i1">-</td><td class="mid" id="i2">-</td><td id="i3">-</td></tr>
+          <tr class="k"><td>Pedidos por cliente para o investimento se pagar</td><td id="r1">-</td><td class="mid" id="r2">-</td><td id="r3">-</td></tr>
+        </table>
+        <div class="read" id="leitura">-</div>
+        <p class="note" style="margin-top:14px;line-height:1.7">Taxas de referência: média de mercado do varejo (RD Station) e funil otimista; o conservador é metade do varejo. Investimento total = mensalidade + verba de anúncio. Comissão do iFood não está na conta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="planos">
+  <div class="wrap">
+    <p class="label">O que está incluso</p>
+    <h2>Tráfego com iFood e social com filmmaker</h2>
+    <p class="sub">Dois serviços que se completam: um traz o pedido, o outro produz o material que faz o pedido acontecer.</p>
+    <div class="two">
+      <div class="panel plan">
+        <span class="badge">Nível 1 · Tráfego e iFood</span>
+        <div class="price">R$ 1.297 <small>/ mês</small></div>
+        <ul>
+          <li>Gestão de tráfego no Meta Ads (Instagram e Facebook), no raio de entrega</li>
+          <li>Gestão da loja no iFood: catálogo, fotos, categorias, promoções e iFood Ads</li>
+          <li>Equipe de design para os anúncios</li>
+          <li>Painel ao vivo com gasto e resultado</li>
+          <li>Relatório semanal e reunião mensal</li>
+        </ul>
+      </div>
+      <div class="panel plan hi">
+        <span class="badge">Social media com filmmaker</span>
+        <div class="price">R$ 1.297 <small>/ mês</small></div>
+        <ul>
+          <li>Captação com filmmaker a cada 2 meses, com 8 a 12 conteúdos</li>
+          <li>3 publicações por semana em imagem ou carrossel</li>
+          <li>Gestão do feed do Instagram</li>
+          <li>Calendário editorial mensal com as ofertas da loja</li>
+          <li>Material reaproveitado nos anúncios</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="investimento" style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <p class="label">Investimento</p>
+    <h2>Duas opções, as duas abaixo de hoje</h2>
+    <p class="sub">A Opção B acrescenta o Google Meu Negócio, para o Ima aparecer também em quem procura mercado no Google Maps.</p>
+    <div class="two">
+      <div class="panel" style="background:var(--bg)">
+        <span class="badge off">Opção A</span>
+        <table class="inv">
+          <tr><td>Nível 1 · Tráfego e iFood</td><td>R$ 1.297,00</td></tr>
+          <tr><td>Social media com filmmaker</td><td>R$ 1.297,00</td></tr>
+          <tr class="t"><td>Total por mês</td><td>R$ 2.594,00</td></tr>
+        </table>
+      </div>
+      <div class="panel hi" style="background:var(--bg)">
+        <span class="badge">Opção B · Mais completa</span>
+        <table class="inv">
+          <tr><td>Nível 1 · Tráfego e iFood</td><td>R$ 1.297,00</td></tr>
+          <tr><td>Social media com filmmaker</td><td>R$ 1.297,00</td></tr>
+          <tr><td>Google Meu Negócio<small>Perfil otimizado, posts semanais e respostas às avaliações</small></td><td>R$ 297,00</td></tr>
+          <tr class="t"><td>Total por mês</td><td>R$ 2.891,00</td></tr>
+        </table>
+      </div>
+    </div>
+    <p class="note" style="margin-top:22px;line-height:1.7">A verba de anúncios (Meta e iFood Ads) é investida pelo Ima, à parte da mensalidade, e é definida junto no início. Prazo e demais condições seguem a minuta de contrato.</p>
+  </div>
+</section>
+
+<section id="autor">
+  <div class="wrap">
+    <p class="label">Quem conduz</p>
+    <h2>João Marot · EmpresAtiva Digital</h2>
+    <div class="author">
+      <div>
+        <p style="font-size:15px;color:var(--body)">Agência de tráfego pago no Rio de Janeiro, no ar desde 2018, focada em negócios locais. Trabalha com Meta Ads, Google Ads e Google Meu Negócio, com uma equipe de gestão, design, conteúdo, CRM e inteligência artificial.</p>
+        <div class="metrics">
+          <div class="metric"><b>+250</b><span>negócios locais atendidos</span></div>
+          <div class="metric"><b>2018</b><span>agência no ar</span></div>
+          <div class="metric"><b>Equipe</b><span>gestão, design e filmmaker</span></div>
+        </div>
+      </div>
+      <div class="bq">Cada real investido no Ima vira um número no relatório da semana: quantos pedidos entraram, quanto custou cada um e o que vamos escalar.</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <p class="label">Perguntas frequentes</p>
+    <h2>Antes de decidir</h2>
+    <details style="margin-top:36px"><summary>E o contrato que o Ima já tem hoje?</summary><p>A gente planeja a entrada junto com vocês, respeitando o aviso prévio do contrato atual, para o Ima não pagar duas agências ao mesmo tempo. A data de início é combinada a partir disso.</p></details>
+    <details><summary>O que quer dizer gerir a loja no iFood?</summary><p>A equipe trabalha dentro do painel da loja: organiza o catálogo e as categorias, coloca foto nos produtos de maior saída, monta as promoções da semana e roda as campanhas de iFood Ads. A separação e a entrega dos pedidos continuam com o Ima.</p></details>
+    <details><summary>A verba de anúncio está na mensalidade?</summary><p>Não. A verba é paga direto às plataformas (Meta e iFood), à parte. Definimos o valor juntos no início, conforme o raio de entrega e a meta de pedidos.</p></details>
+    <details><summary>De onde vêm as taxas do simulador?</summary><p>São médias de mercado do varejo (RD Station) e de um funil otimista, usadas como referência. Os números reais do Ima substituem essas taxas a partir do primeiro mês de operação.</p></details>
+    <details><summary>Em quanto tempo aparece resultado?</summary><p>O primeiro mês é de ajuste: loja organizada, anúncios no ar e a primeira leitura de custo por pedido. A partir daí, o relatório semanal mostra a evolução. Não prometemos número; mostramos o número.</p></details>
+  </div>
+</section>
+
+<section class="final" id="proximos">
+  <div class="wrap">
+    <p class="label">Próximos passos</p>
+    <h2>Da proposta ao primeiro pedido</h2>
+    <p class="sub">Proposta válida até 15/12/2026.</p>
+    <div class="steps">
+      <div class="card"><div class="n">01</div><h3>Números da loja</h3><p>Ticket médio, pedidos por mês no iFood e margem preenchidos no simulador, para a conta sair com os dados reais do Ima.</p></div>
+      <div class="card"><div class="n">02</div><h3>Conversa com o João</h3><p>Uma reunião curta para validar a projeção, escolher a opção e combinar a data de entrada.</p></div>
+      <div class="card"><div class="n">03</div><h3>Retorno até 15/12</h3><p>Decisão dentro da validade da proposta. Com o sim, entram contrato e a organização da loja no iFood.</p></div>
+    </div>
+    <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar com o João</a>
+  </div>
+</section>
+
+<footer>EmpresAtiva Digital · Proposta · Rio de Janeiro · 2026</footer>
+
+<script>
+(function(){
+  var rates=[0.01835,0.0367,0.0551];
+  var brl=function(n){return n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});};
+  var int=function(n){return Math.round(n).toLocaleString('pt-BR');};
+  var num=function(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)?v:0;};
+  function calc(){
+    var ticket=num('ticket'),margem=num('margem')/100,verba=num('verba'),cpc=num('cpc'),fee=num('opcao');
+    var visitas=cpc>0?verba/cpc:0,inv=fee+verba,lucroUnit=ticket*margem,payback=[];
+    rates.forEach(function(r,i){
+      var k=i+1,ped=Math.round(visitas*r),fat=ped*ticket,luc=fat*margem;
+      document.getElementById('v'+k).textContent=int(visitas);
+      document.getElementById('p'+k).textContent=int(ped);
+      document.getElementById('f'+k).textContent=brl(fat);
+      document.getElementById('l'+k).textContent=brl(luc);
+      document.getElementById('i'+k).textContent=brl(inv);
+      var pb=(ped>0&&lucroUnit>0)?inv/(ped*lucroUnit):null;
+      payback.push(pb);
+      document.getElementById('r'+k).textContent=pb===null?'-':(pb<=1?'1ª compra paga':pb.toLocaleString('pt-BR',{maximumFractionDigits:1})+' pedidos');
+    });
+    var m=payback[1],t;
+    if(m===null){t='Preencha ticket, margem, verba e custo por visita para ver a leitura.';}
+    else if(m<=1){t='No cenário de varejo, a primeira compra de cada cliente novo já paga o investimento do mês. O que vier de recompra é ganho adicional.';}
+    else{t='No cenário de varejo, cada cliente novo precisa fazer cerca de '+m.toLocaleString('pt-BR',{maximumFractionDigits:1})+' pedidos para o investimento do mês se pagar. Em supermercado a recompra é o jogo: por isso o relatório acompanha clientes recorrentes toda semana.';}
+    document.getElementById('leitura').textContent=t;
+  }
+  ['ticket','margem','verba','cpc','opcao'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+  calc();
+})();
+</script>
+</body>
+</html>
