@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Proposta · Dr. Rafael Castro · EmpresAtiva</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0B0B; --panel:#121713; --green:#15251B; --line:#232421; --line2:#222A23;
+  --accent:#B26936; --accent-hi:#D4915A; --text:#F3F3F3; --body:#D6D1C6; --muted:#A6A6A6; --dim:#6E726B;
+  --sans:'Poppins',Arial,Helvetica,sans-serif; --mono:'Space Mono','Courier New',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--body);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1080px,88vw);margin:0 auto}
+section{padding:96px 0}
+h1,h2,h3{color:var(--text);font-family:var(--sans)}
+h1{font-weight:800;text-transform:uppercase;font-size:clamp(36px,5.6vw,66px);line-height:1.05;letter-spacing:-.01em;max-width:17ch}
+h1 em,h2 em{font-style:normal;color:var(--accent)}
+h2{font-weight:800;text-transform:uppercase;font-size:clamp(28px,4vw,44px);line-height:1.08;margin-bottom:18px;max-width:20ch}
+h3{font-weight:700;font-size:18px;line-height:1.3}
+.label{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.label::before{content:"";width:26px;height:1px;background:var(--accent)}
+.sub{color:var(--body);max-width:58ch;font-size:17px;margin-bottom:44px}
+.top{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-weight:800;font-size:14px;letter-spacing:.02em;text-transform:uppercase;color:var(--text)}
+.logo b{color:var(--accent)}
+.btn{display:inline-block;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:13px 22px;border:1px solid var(--accent);background:var(--accent);color:#0B0B0B;border-radius:2px;transition:filter .15s}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:transparent;border-color:#3A3B38;color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent)}
+.hero{padding:104px 0 88px;background:
+  linear-gradient(rgba(21,37,27,.35) 1px,transparent 1px) 0 0/64px 64px,
+  linear-gradient(90deg,rgba(21,37,27,.35) 1px,transparent 1px) 0 0/64px 64px,
+  radial-gradient(ellipse at 70% 0%,rgba(21,37,27,.9),transparent 60%),var(--bg)}
+.hero p.lede{font-size:18px;max-width:52ch;margin:26px 0 32px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.note{font-family:var(--mono);font-size:12px;color:var(--dim);line-height:1.7}
+.alt{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:28px 24px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;color:var(--accent);line-height:1.1}
+.stat span{font-size:13px;color:var(--muted);display:block;margin-top:6px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.cards.three{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:26px}
+.card .n{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:14px}
+.card p{font-size:14.5px;color:var(--muted);margin-top:8px}
+.quote{border-left:3px solid var(--accent);padding:6px 0 6px 24px;margin-top:44px;font-size:clamp(19px,2.2vw,24px);font-weight:600;color:var(--text);line-height:1.45;max-width:46ch}
+.quote span{color:var(--accent-hi)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line2);border-radius:3px;padding:30px}
+.panel.hi{border-color:#4A3322}
+.panel h4{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin-bottom:18px}
+.panel.hi h4{color:var(--accent-hi)}
+.panel p{font-size:14.5px;color:var(--muted)}
+.panel p+p{margin-top:12px}
+.big{font-size:clamp(34px,4.4vw,52px);font-weight:800;color:var(--accent);line-height:1.1;margin-bottom:12px}
+.steps6{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:22px}
+.step .n{font-family:var(--mono);color:var(--accent);font-size:13px;margin-bottom:8px}
+.step p{font-size:14px;color:var(--muted);margin-top:6px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.item{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:20px}
+.item .n{font-family:var(--mono);color:var(--accent);font-size:13px;padding-top:2px}
+.item p{font-size:14px;color:var(--muted);margin-top:4px}
+.plan .price{font-size:44px;font-weight:800;color:var(--text);line-height:1;margin:6px 0 6px}
+.plan .price small{font-size:14px;font-weight:400;color:var(--muted)}
+.plan .fee{font-family:var(--mono);font-size:12px;color:var(--dim);margin-bottom:18px}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.plan li{position:relative;padding-left:20px;font-size:14.5px;color:var(--body)}
+.plan li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+.badge{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#0B0B0B;background:var(--accent);padding:4px 10px;border-radius:2px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:14px 10px;border-top:1px solid var(--line);vertical-align:top;text-align:left}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border-top:none}
+td+td,th+th{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--text)}
+tr.t td{font-weight:700;color:var(--accent-hi)}
+.tablewrap{overflow-x:auto}
+.cta-card{background:var(--green);border:1px solid #2C4434;border-radius:3px;padding:32px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.cta-card .price{font-size:clamp(34px,4.4vw,48px);font-weight:800;color:var(--text);line-height:1}
+.cta-card .price small{font-size:14px;font-weight:400;color:var(--muted)}
+.cta-card p{font-size:13px;color:var(--muted)}
+.cta-card .btn{text-align:center;margin-top:8px}
+.inv{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:stretch}
+.author{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center}
+.metrics{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap}
+.metric{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:14px 20px}
+.metric b{display:block;font-size:24px;font-weight:800;color:var(--accent)}
+.metric span{font-size:12px;color:var(--muted)}
+.bq{background:var(--green);border-left:3px solid var(--accent);padding:26px 28px;font-size:17px;font-weight:600;color:var(--text);line-height:1.5}
+.xlist{list-style:none;display:flex;flex-direction:column}
+.xlist li{padding:12px 0 12px 24px;border-top:1px solid var(--line);font-size:14.5px;position:relative}
+.xlist li:first-child{border-top:none}
+.xlist li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-weight:600;color:var(--text);font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-family:var(--mono);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--muted);font-size:14.5px;max-width:64ch}
+.final{text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(21,37,27,.95),var(--bg) 70%);padding:104px 0 96px}
+.final .label{justify-content:center}
+.final .label::before{display:none}
+.final h2{margin-left:auto;margin-right:auto;max-width:18ch}
+.final .sub{margin-left:auto;margin-right:auto}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left;margin:0 0 40px}
+.valid{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--accent-hi);border:1px solid #4A3322;padding:10px 16px;border-radius:2px;margin-bottom:28px}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);line-height:1.8}
+@media (max-width:860px){
+  section{padding:68px 0}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:none;padding-left:0}
+  .stat{border-top:1px solid var(--line)} .stat:nth-child(-n+2){border-top:none}
+  .cards,.cards.three,.two,.items,.inv,.author,.steps3,.steps6{grid-template-columns:1fr}
+}
+@media print{.top{position:static}.btn{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">EmpresAtiva <b>Digital</b></div>
+    <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <p class="label">Proposta comercial · Dr. Rafael Castro</p>
+    <h1>Demanda previsível para a sua cirurgia plástica <em>em Campo Grande</em></h1>
+    <p class="lede">Para o Dr. Rafael Castro e a Nayara. Tráfego pago no Google e no Meta, atendente com IA e CRM em uma estrutura só: cada paciente interessada rastreada, classificada e entregue no WhatsApp, e cada real investido ligado a consulta e cirurgia.</p>
+    <div class="cta">
+      <a class="btn" href="#investimento">Ver investimento</a>
+      <a class="btn ghost" href="#projecao">Ver a projeção</a>
+    </div>
+    <p class="note">Proposta de 11/12/2026 · Campo Grande/MS · Válida até quarta-feira, 23/12/2026</p>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>R$ 10M+</b><span>em tráfego pago gerido</span></div>
+    <div class="stat"><b>+250</b><span>negócios atendidos</span></div>
+    <div class="stat"><b>2018</b><span>agência no ar</span></div>
+    <div class="stat"><b>7 dias</b><span>corridos para o sistema completo no ar, após pagamento e acessos</span></div>
+  </div>
+</div>
+
+<section id="diagnostico">
+  <div class="wrap">
+    <p class="label">O diagnóstico</p>
+    <h2>Autoridade de sobra. O caminho até a consulta é que falha.</h2>
+    <p class="sub">O que o Raio-X da presença digital mostrou em 11/12/2026, e que conversamos na reunião. A vitrine recebeu nota 7 de 10: 195 avaliações nota 5,0, formação na UNESP, selo SBCP e quase 60 mil seguidores. O que falta é sistema.</p>
+    <div class="cards">
+      <div class="card"><div class="n">01</div><h3>O caminho até a consulta tem buracos</h3><p>O ícone de WhatsApp do rodapé do site está com o link quebrado e o botão de agendar passa por uma página intermediária. Para uma consulta de R$ 950, levar direto ao WhatsApp sem triagem atrai muita gente sem perfil.</p></div>
+      <div class="card"><div class="n">02</div><h3>Anúncio rodando sem fechar o ciclo</h3><p>Cerca de R$ 500 por mês em 7 anúncios no Meta, e os dois mais antigos levam ao perfil do Instagram, não à conversa. Sem rastreio, não dá para ver quantas consultas e cirurgias o anúncio trouxe.</p></div>
+      <div class="card"><div class="n">03</div><h3>O Google está vazio</h3><p>A busca "cirurgião plástico Campo Grande" tem cerca de 50 pesquisas por mês e nenhum cirurgião anuncia nela. No Maps, o Dr. Rafael aparece em 3º, atrás de Felipe Brito e Daniel Nunes.</p></div>
+      <div class="card"><div class="n">04</div><h3>195 elogios sem resposta</h3><p>Nenhuma das 74 avaliações que analisamos tem resposta do consultório, enquanto os dois concorrentes à frente respondem quase todas. Isso pesa na posição no Google.</p></div>
+    </div>
+    <div class="quote">As pacientes reclamam de consulta corrida nos concorrentes e elogiam o Dr. Rafael por <span>atender sem pressa e responder todas as dúvidas.</span> Esse é o anúncio que ninguém em Campo Grande está fazendo.</div>
+  </div>
+</section>
+
+<section class="alt" id="plano">
+  <div class="wrap">
+    <p class="label">O plano para o Dr. Rafael</p>
+    <h2>Onde a operação começa</h2>
+    <p class="sub">Primeiro ocupar o espaço livre no Google e arrumar o caminho até a consulta. Depois escalar o que trouxer consulta e cirurgia.</p>
+    <div class="steps6">
+      <div class="step"><div class="n">01 · Google</div><h3>Ocupar a busca vazia</h3><p>Campanha para "cirurgião plástico Campo Grande" e para os procedimentos prioritários do Dr. Rafael.</p></div>
+      <div class="step"><div class="n">02 · Páginas</div><h3>Uma página por procedimento</h3><p>Mastopexia, contorno corporal e os demais que o doutor quiser priorizar, cada uma com triagem e origem do contato.</p></div>
+      <div class="step"><div class="n">03 · WhatsApp</div><h3>Caminho sem buracos</h3><p>Link do rodapé corrigido, mensagem pronta que diz de onde a paciente veio e alerta imediato para a equipe.</p></div>
+      <div class="step"><div class="n">04 · Meta</div><h3>Anúncio que leva à conversa</h3><p>Trocar os anúncios que levam ao perfil por anúncios que levam ao WhatsApp, com o ângulo da consulta sem pressa.</p></div>
+      <div class="step"><div class="n">05 · Google Meu Negócio</div><h3>Responder as avaliações</h3><p>Rotina de respostas e otimização do perfil para disputar as primeiras posições no Maps.</p></div>
+      <div class="step"><div class="n">06 · Medir e escalar</div><h3>Conversa, consulta, cirurgia</h3><p>Cada conversa classificada pela IA e devolvida ao Google e ao Meta, para o algoritmo buscar quem fecha.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projecao">
+  <div class="wrap">
+    <p class="label">Projeção para o seu negócio</p>
+    <h2>A conta, com os números que conversamos</h2>
+    <p class="sub">Exemplo apresentado na reunião: R$ 1.500 por mês em anúncios, custo por lead de R$ 20 e consulta de R$ 950, com a referência de mercado do nicho de saúde e estética e o fee da EmpresAtiva dentro da conta. Aqui só entram as consultas. Nenhuma cirurgia está contada.</p>
+    <div class="two">
+      <div class="panel">
+        <div class="tablewrap">
+          <table>
+            <tr><th>Item</th><th>Cenário base</th><th>Conservador<br>(metade)</th></tr>
+            <tr><td>Investimento em anúncios por mês</td><td>R$ 1.500</td><td>R$ 1.500</td></tr>
+            <tr><td>Custo por lead estimado</td><td>R$ 20</td><td>R$ 20</td></tr>
+            <tr><td>Leads por mês</td><td>75</td><td>75</td></tr>
+            <tr><td>Qualificados (referência do nicho: 22,4%)</td><td>17</td><td>17</td></tr>
+            <tr><td>Consultas por mês (36,3% dos qualificados)</td><td>6</td><td>3</td></tr>
+            <tr><td>Valor da consulta</td><td>R$ 950</td><td>R$ 950</td></tr>
+            <tr><td>Retorno só em consultas por mês</td><td>R$ 5.700</td><td>R$ 2.850</td></tr>
+            <tr><td>Fee EmpresAtiva, Nível 02</td><td>R$ 2.797</td><td>R$ 2.797</td></tr>
+            <tr class="t"><td>Custo total por mês (fee + verba de mídia)</td><td>R$ 4.297</td><td>R$ 4.297</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="panel hi">
+        <h4>O que decide a conta</h4>
+        <div class="big">5 consultas</div>
+        <p>Com 5 consultas no mês, o custo total da operação já está pago, sem contar nenhuma cirurgia.</p>
+        <p>Cada cirurgia que sair dessas consultas entra por cima. O ticket médio dos procedimentos e a taxa de consulta para cirurgia do consultório completam a conta no nosso retorno, com os números do Dr. Rafael.</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:22px">A projeção é um cenário calculado com referências de mercado (RD Station, saúde e estética) e com o valor de consulta informado na reunião. Não é garantia de resultado. A verba de R$ 1.500 é o exemplo apresentado na reunião.</p>
+  </div>
+</section>
+
+<section class="alt" id="entrega">
+  <div class="wrap">
+    <p class="label">A entrega</p>
+    <h2>O que o consultório leva na operação</h2>
+    <p class="sub">Uma equipe completa, não uma pessoa só, com painel ao vivo e fechamento todo mês.</p>
+    <div class="items">
+      <div class="item"><div class="n">01</div><div><h3>Páginas por procedimento</h3><p>Site de captura para cada procedimento, com rastreamento de origem em cada contato.</p></div></div>
+      <div class="item"><div class="n">02</div><div><h3>Criativos</h3><p>Designer especializada: card, story, carrossel e vídeo. Briefing dos próximos vídeos para o filmmaker do Dr. Rafael e edição do material gravado.</p></div></div>
+      <div class="item"><div class="n">03</div><div><h3>Classificação inteligente</h3><p>A IA lê cada conversa e separa paciente com perfil de contato frio.</p></div></div>
+      <div class="item"><div class="n">04</div><div><h3>Alerta de lead</h3><p>Notificação imediata no WhatsApp da equipe. Tempo de resposta é consulta marcada.</p></div></div>
+      <div class="item"><div class="n">05</div><div><h3>Atendente IA</h3><p>Responde, qualifica e dá sequência às conversas fora do horário do consultório.</p></div></div>
+      <div class="item"><div class="n">06</div><div><h3>CRM e painel ao vivo</h3><p>Funil visual com histórico e WhatsApp integrado, e relatório mensal comparado ao benchmark do nicho.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="caso">
+  <div class="wrap">
+    <p class="label">Caso de cirurgia plástica</p>
+    <h2>O que acontece quando o ciclo fecha</h2>
+    <p class="sub">Um cirurgião plástico atendido pela EmpresAtiva, em um mês de operação.</p>
+    <div class="cards three">
+      <div class="card"><div class="n">Leads</div><div class="big">167</div><p>pacientes interessadas em cirurgia</p></div>
+      <div class="card"><div class="n">Custo por lead</div><div class="big">R$ 12</div><p>custo médio de aquisição</p></div>
+      <div class="card"><div class="n">Faturado</div><div class="big">R$ 203 mil</div><p>em procedimentos, 101 vezes o investimento em anúncios</p></div>
+    </div>
+    <p class="note" style="margin-top:22px">Resultado fora da curva, mostrado como referência do que o sistema mede. Não é promessa de resultado.</p>
+  </div>
+</section>
+
+<section class="alt" id="planos">
+  <div class="wrap">
+    <p class="label">O nível indicado</p>
+    <h2>Nível 02 · Operação</h2>
+    <p class="sub">O Google é a maior oportunidade e o Meta já está rodando, então a operação precisa das duas plataformas. O Nível 02 traz também o CRM, a atendente IA e o Google Meu Negócio com as respostas às avaliações.</p>
+    <div class="two">
+      <div class="panel plan hi">
+        <span class="badge">Indicado para o Dr. Rafael</span>
+        <h3>Nível 02 · Operação</h3>
+        <div class="price">R$ 2.797 <small>/ mês</small></div>
+        <p class="fee">Verba de mídia gerida no fee: até R$ 3.000/mês, paga por você à plataforma. Excedente: +20%.</p>
+        <ul>
+          <li>Google Ads e Meta Ads em operação simultânea</li>
+          <li>Páginas por procedimento com rastreamento de origem e criativos por designer especializada</li>
+          <li>WhatsApp integrado: alerta de lead e resposta automática</li>
+          <li>Classificação inteligente e retorno dos qualificados ao Meta e ao Google</li>
+          <li>CRM EmpresAtiva: funil visual, histórico e WhatsApp, com acesso para a equipe</li>
+          <li>Atendente IA: responde, qualifica e agenda fora do horário</li>
+          <li>Painel Criativo × Funil: o que gera consulta, não só lead</li>
+          <li>Playbook comercial, treinamento inicial da equipe e fila de leads parados</li>
+          <li>Google Meu Negócio: otimização completa do perfil</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>Os três níveis apresentados</h4>
+        <div class="tablewrap">
+          <table>
+            <tr><th>Entregável</th><th>N01</th><th>N02</th><th>N03</th></tr>
+            <tr><td>Plataformas de anúncio</td><td>1</td><td>2</td><td>2</td></tr>
+            <tr><td>CRM com acesso próprio</td><td>Não</td><td>Sim</td><td>Sim</td></tr>
+            <tr><td>Atendente IA</td><td>+R$ 297</td><td>Sim</td><td>Sim</td></tr>
+            <tr><td>Google Meu Negócio</td><td>+R$ 497</td><td>Sim</td><td>Sim</td></tr>
+            <tr><td>Treinamento semanal e SDR</td><td>Não</td><td>Não</td><td>Sim</td></tr>
+            <tr><td>Social media essencial</td><td>+R$ 497</td><td>+R$ 497</td><td>Sim</td></tr>
+            <tr class="t"><td>Fee mensal</td><td>R$ 1.897</td><td>R$ 2.797</td><td>R$ 4.997</td></tr>
+          </table>
+        </div>
+        <p class="note" style="margin-top:16px">Verba de mídia gerida no fee: até R$ 2.000 (N01), R$ 3.000 (N02) e R$ 6.000 (N03) por mês. Excedente: +20%.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="investimento">
+  <div class="wrap">
+    <p class="label">Investimento</p>
+    <h2>O que você paga e o que é verba de mídia</h2>
+    <p class="sub">Dois valores separados: o fee da EmpresAtiva e a verba de anúncios, que o consultório paga direto à plataforma.</p>
+    <div class="inv">
+      <div class="panel">
+        <h4>Condições do contrato</h4>
+        <ul class="xlist">
+          <li><b style="color:var(--text)">Compromisso:</b> contrato de 6 meses, tempo para o sistema amadurecer e entregar resultado sustentável.</li>
+          <li><b style="color:var(--text)">Início:</b> primeira mensalidade paga na assinatura. A operação entra em campo em até 2 dias úteis após a confirmação.</li>
+          <li><b style="color:var(--text)">Taxa de implantação:</b> R$ 997, isenta no contrato de 6 meses. Cobrada na modalidade mensal.</li>
+          <li><b style="color:var(--text)">Modalidade mensal:</b> sem prazo de compromisso, com acréscimo de 35% sobre o nível escolhido.</li>
+          <li><b style="color:var(--text)">Verba de mídia:</b> paga por você à plataforma. No Nível 02, o fee cobre a gestão de até R$ 3.000/mês. Excedente: +20%.</li>
+          <li><b style="color:var(--text)">Renovação e saída:</b> após os 6 meses, renovação automática por mais 180 dias, salvo aviso com 30 dias de antecedência do fim do período. Rescisão antes do fim do prazo: aviso de 30 dias e multa de 20% sobre as mensalidades restantes. Na saída antecipada, a taxa de implantação não se soma à multa.</li>
+          <li><b style="color:var(--text)">Seus dados:</b> contas de anúncio, dados e histórico pertencem ao consultório, exportáveis a qualquer momento.</li>
+        </ul>
+      </div>
+      <div class="cta-card">
+        <p class="label">Nível indicado</p>
+        <div class="price">R$ 2.797 <small>/ mês</small></div>
+        <p>Nível 02, com Google e Meta, CRM, atendente IA e Google Meu Negócio. Verba de mídia à parte.</p>
+        <p><b style="color:var(--text)">Garantia de implantação:</b> sistema completo no ar em até 7 dias corridos após a confirmação do pagamento e a liberação completa dos acessos. Se atrasarmos por responsabilidade nossa, o mês em curso é creditado integralmente na mensalidade seguinte.</p>
+        <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar com o João</a>
+      </div>
+    </div>
+    <p class="note" style="margin-top:22px">Reforços opcionais: social media essencial (4 posts por mês) +R$ 497 · conteúdo com filmmaker da EmpresAtiva R$ 2.497 por mês. Não garantimos resultado: garantimos execução, rastreio e correção.</p>
+  </div>
+</section>
+
+<section class="alt" id="autor">
+  <div class="wrap">
+    <p class="label">Quem conduz</p>
+    <h2>João Marot · EmpresAtiva Digital</h2>
+    <div class="author">
+      <div>
+        <p style="font-size:15px;color:var(--body)">Founder e head de estratégia da EmpresAtiva. Ex-capitão do Exército, formado pela AMAN, certificado em Google Ads e Meta Ads. Saúde e estética é o nicho onde a agência mais opera. Junto com ele, uma equipe com gestor de tráfego (Meta e Google), designer, web designer, especialista em CRM, em IA e em Google Meu Negócio.</p>
+        <div class="metrics">
+          <div class="metric"><b>R$ 10M+</b><span>em tráfego pago</span></div>
+          <div class="metric"><b>+250</b><span>negócios atendidos</span></div>
+          <div class="metric"><b>5,0</b><span>no Google</span></div>
+        </div>
+      </div>
+      <div class="bq">Você não contrata um freelancer. Você ativa uma equipe completa, em operação.</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <p class="label">Antes de decidir</p>
+    <h2>Dúvidas comuns</h2>
+    <details style="margin-top:36px"><summary>Já investimos em anúncio e não vemos o retorno.</summary><p>Hoje o anúncio roda sem rastreio até a consulta. O sistema liga cada conversa à sua origem e mostra, todo mês, quantas consultas e cirurgias cada real trouxe. É com esse número na mão que o doutor decide se aumenta a verba.</p></details>
+    <details><summary>Levar direto ao WhatsApp não traz paciente sem perfil?</summary><p>Traz, quando não há triagem. Por isso cada contato passa por página com triagem e pela classificação da IA, e só os qualificados voltam ao Google e ao Meta como sinal para o algoritmo.</p></details>
+    <details><summary>E a publicidade médica?</summary><p>Os anúncios são escritos sem antes e depois e sem prometer resultado. O ângulo é o atendimento: consulta sem pressa, dúvidas respondidas e acompanhamento no pré e no pós.</p></details>
+    <details><summary>E se não gerar resultado?</summary><p>Cada real é rastreado. O que não performa é identificado e corrigido no acompanhamento. Não prometemos resultado: entregamos execução, rastreio e correção.</p></details>
+    <details><summary>Preciso apresentar ao doutor.</summary><p>Correto. Esta proposta e o Raio-X ficam com vocês por escrito, e na conversa de retorno tiramos as dúvidas do Dr. Rafael com os dados na mão.</p></details>
+  </div>
+</section>
+
+<section class="final" id="proximos">
+  <div class="wrap">
+    <p class="label">Próximos passos</p>
+    <h2>Da proposta à decisão</h2>
+    <p class="sub">Três passos, com data para o retorno.</p>
+    <div class="steps3">
+      <div class="card"><div class="n">01</div><h3>O doutor analisa</h3><p>A Nayara apresenta ao Dr. Rafael esta proposta e o Raio-X. Qualquer dúvida, é só chamar no WhatsApp.</p></div>
+      <div class="card"><div class="n">02</div><h3>Conversa de retorno</h3><p>Sexta-feira, 18/12/2026, às 15h de Campo Grande, para ouvir o feedback do doutor e decidir os próximos passos.</p></div>
+      <div class="card"><div class="n">03</div><h3>Contrato e início</h3><p>Contrato assinado e primeira mensalidade confirmada: operação em campo em até 2 dias úteis e sistema completo em até 7 dias corridos.</p></div>
+    </div>
+    <p class="valid">Proposta válida até quarta-feira, 23/12/2026</p><br>
+    <a class="btn" href="https://wa.me/5521983424319" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</section>
+
+<footer>EmpresAtiva Digital · Proposta para Dr. Rafael Castro · 11/12/2026<br>Av. das Américas 12.900 · Sala 403B · Recreio dos Bandeirantes · Rio de Janeiro/RJ</footer>
+
+</body>
+</html>
